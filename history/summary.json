@@ -11,9 +11,9 @@
     "uptimeMonth": "98.93%",
     "uptimeYear": "99.88%",
     "time": 112,
-    "timeDay": 68,
-    "timeWeek": 78,
-    "timeMonth": 95,
+    "timeDay": 74,
+    "timeWeek": 80,
+    "timeMonth": 96,
     "timeYear": 115,
     "dailyMinutesDown": {
       "2025-12-22": 29,
@@ -30,7 +30,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.siempreconectado.pe.ico",
     "slug": "siempre-conectado-hp",
     "status": "down",
-    "uptime": "5.00%",
+    "uptime": "4.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -41,7 +41,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 669,
+      "2026-12-17": 290,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -404,8 +405,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -416,13 +416,13 @@
     "status": "up",
     "uptime": "99.50%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "93.29%",
+    "uptimeWeek": "94.83%",
     "uptimeMonth": "97.93%",
     "uptimeYear": "97.64%",
-    "time": 943,
-    "timeDay": 1089,
-    "timeWeek": 1112,
-    "timeMonth": 1214,
+    "time": 944,
+    "timeDay": 1103,
+    "timeWeek": 1244,
+    "timeMonth": 1247,
     "timeYear": 949,
     "dailyMinutesDown": {
       "2026-08-03": 64,
@@ -492,9 +492,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.79%",
     "time": 776,
-    "timeDay": 744,
+    "timeDay": 600,
     "timeWeek": 663,
-    "timeMonth": 659,
+    "timeMonth": 664,
     "timeYear": 759,
     "dailyMinutesDown": {
       "2026-04-26": 161,
@@ -563,7 +563,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.dyj-consultores.com.pe.ico",
     "slug": "consultoria",
     "status": "down",
-    "uptime": "57.14%",
+    "uptime": "57.12%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -574,7 +574,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 669,
+      "2026-12-17": 290,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -937,8 +938,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -947,18 +947,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.camaclinica.pe.ico",
     "slug": "cama-clinica",
     "status": "down",
-    "uptime": "77.76%",
+    "uptime": "77.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "12.68%",
-    "time": 593,
+    "uptimeYear": "12.47%",
+    "time": 594,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 735,
+    "timeYear": 743,
     "dailyMinutesDown": {
-      "2026-12-16": 669,
+      "2026-12-17": 290,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1297,7 +1298,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 669,
+      "2026-12-17": 290,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1660,8 +1662,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -1681,7 +1682,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 670,
+      "2026-12-17": 290,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -2044,8 +2046,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   }
 ]
