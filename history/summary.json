@@ -11,9 +11,9 @@
     "uptimeMonth": "98.93%",
     "uptimeYear": "99.88%",
     "time": 112,
-    "timeDay": 105,
-    "timeWeek": 82,
-    "timeMonth": 95,
+    "timeDay": 77,
+    "timeWeek": 80,
+    "timeMonth": 94,
     "timeYear": 115,
     "dailyMinutesDown": {
       "2025-12-22": 29,
@@ -30,7 +30,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.siempreconectado.pe.ico",
     "slug": "siempre-conectado-hp",
     "status": "down",
-    "uptime": "4.99%",
+    "uptime": "4.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -41,7 +41,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 231,
+      "2026-12-21": 255,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -404,8 +405,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -415,15 +415,15 @@
     "slug": "distribuidora-navarrete",
     "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "94.73%",
-    "uptimeWeek": "91.26%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.36%",
     "uptimeMonth": "96.17%",
     "uptimeYear": "97.66%",
-    "time": 951,
-    "timeDay": 2398,
-    "timeWeek": 1784,
-    "timeMonth": 1383,
-    "timeYear": 958,
+    "time": 952,
+    "timeDay": 1636,
+    "timeWeek": 1827,
+    "timeMonth": 1393,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-08-05": 154,
       "2026-08-07": 230,
@@ -493,10 +493,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.79%",
     "time": 777,
-    "timeDay": 699,
-    "timeWeek": 665,
-    "timeMonth": 631,
-    "timeYear": 759,
+    "timeDay": 936,
+    "timeWeek": 653,
+    "timeMonth": 643,
+    "timeYear": 760,
     "dailyMinutesDown": {
       "2026-04-26": 161,
       "2026-04-28": 100,
@@ -564,7 +564,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.dyj-consultores.com.pe.ico",
     "slug": "consultoria",
     "status": "down",
-    "uptime": "57.02%",
+    "uptime": "56.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -575,7 +575,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 231,
+      "2026-12-21": 255,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -938,8 +939,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -948,18 +948,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.camaclinica.pe.ico",
     "slug": "cama-clinica",
     "status": "down",
-    "uptime": "77.60%",
+    "uptime": "77.55%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "11.66%",
-    "time": 599,
+    "uptimeYear": "11.38%",
+    "time": 600,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 769,
+    "timeYear": 777,
     "dailyMinutesDown": {
-      "2026-12-20": 231,
+      "2026-12-21": 255,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -1291,7 +1292,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/imprimeloqueamas.com.ico",
     "slug": "h-pimprime",
     "status": "down",
-    "uptime": "3.55%",
+    "uptime": "3.54%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1302,7 +1303,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 232,
+      "2026-12-21": 255,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -1665,8 +1667,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -1675,7 +1676,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/amd-ryzen.com.pe.ico",
     "slug": "adm-ryzen",
     "status": "down",
-    "uptime": "18.28%",
+    "uptime": "18.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1686,7 +1687,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 232,
+      "2026-12-21": 255,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -2049,8 +2051,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   }
 ]
