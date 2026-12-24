@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 112,
-    "timeDay": 86,
-    "timeWeek": 88,
+    "timeDay": 91,
+    "timeWeek": 87,
     "timeMonth": 84,
     "timeYear": 112,
     "dailyMinutesDown": {
@@ -28,7 +28,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.siempreconectado.pe.ico",
     "slug": "siempre-conectado-hp",
     "status": "down",
-    "uptime": "4.98%",
+    "uptime": "4.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -39,7 +39,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1134,
+      "2026-12-24": 184,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -402,8 +403,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -411,19 +411,18 @@
     "url": "https://www.distribuidoranavarrete.com.pe",
     "icon": "https://icons.duckduckgo.com/ip3/www.distribuidoranavarrete.com.pe.ico",
     "slug": "distribuidora-navarrete",
-    "status": "up",
-    "uptime": "99.48%",
-    "uptimeDay": "71.47%",
-    "uptimeWeek": "78.11%",
+    "status": "down",
+    "uptime": "99.49%",
+    "uptimeDay": "71.36%",
+    "uptimeWeek": "78.10%",
     "uptimeMonth": "92.89%",
-    "uptimeYear": "97.52%",
-    "time": 952,
-    "timeDay": 2723,
-    "timeWeek": 1889,
+    "uptimeYear": "97.56%",
+    "time": 953,
+    "timeDay": 3728,
+    "timeWeek": 1915,
     "timeMonth": 1417,
     "timeYear": 969,
     "dailyMinutesDown": {
-      "2026-08-07": 198,
       "2026-08-08": 121,
       "2026-08-09": 269,
       "2026-08-10": 112,
@@ -477,7 +476,8 @@
       "2026-12-20": 76,
       "2026-12-21": 586,
       "2026-12-22": 440,
-      "2026-12-23": 411
+      "2026-12-23": 411,
+      "2026-12-24": 2
     }
   },
   {
@@ -492,9 +492,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.79%",
     "time": 777,
-    "timeDay": 944,
-    "timeWeek": 682,
-    "timeMonth": 663,
+    "timeDay": 286,
+    "timeWeek": 629,
+    "timeMonth": 651,
     "timeYear": 761,
     "dailyMinutesDown": {
       "2026-04-26": 161,
@@ -563,7 +563,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.dyj-consultores.com.pe.ico",
     "slug": "consultoria",
     "status": "down",
-    "uptime": "56.90%",
+    "uptime": "56.89%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -574,7 +574,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1135,
+      "2026-12-24": 184,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -937,8 +938,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -947,18 +947,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.camaclinica.pe.ico",
     "slug": "cama-clinica",
     "status": "down",
-    "uptime": "77.44%",
+    "uptime": "77.42%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "10.67%",
-    "time": 604,
+    "uptimeYear": "10.58%",
+    "time": 605,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 516,
+    "timeYear": 523,
     "dailyMinutesDown": {
-      "2026-12-23": 1135,
+      "2026-12-24": 184,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1304,7 +1305,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1135,
+      "2026-12-24": 184,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1667,8 +1669,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -1688,7 +1689,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1135,
+      "2026-12-24": 184,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -2051,8 +2053,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   }
 ]
