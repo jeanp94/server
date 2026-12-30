@@ -39,7 +39,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 311,
+      "2026-12-30": 526,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -411,19 +411,19 @@
     "url": "https://www.distribuidoranavarrete.com.pe",
     "icon": "https://icons.duckduckgo.com/ip3/www.distribuidoranavarrete.com.pe.ico",
     "slug": "distribuidora-navarrete",
-    "status": "up",
+    "status": "down",
     "uptime": "99.47%",
-    "uptimeDay": "94.21%",
-    "uptimeWeek": "90.38%",
-    "uptimeMonth": "91.62%",
+    "uptimeDay": "94.10%",
+    "uptimeWeek": "90.36%",
+    "uptimeMonth": "91.61%",
     "uptimeYear": "97.46%",
-    "time": 956,
+    "time": 954,
     "timeDay": 1208,
     "timeWeek": 1347,
     "timeMonth": 1346,
     "timeYear": 975,
     "dailyMinutesDown": {
-      "2026-08-08": 83,
+      "2026-08-08": 47,
       "2026-08-09": 269,
       "2026-08-10": 112,
       "2026-08-11": 360,
@@ -478,7 +478,7 @@
       "2026-12-22": 440,
       "2026-12-23": 411,
       "2026-12-24": 475,
-      "2026-12-30": 83
+      "2026-12-30": 85
     }
   },
   {
@@ -575,7 +575,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 311,
+      "2026-12-30": 526,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -952,14 +952,14 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "8.91%",
+    "uptimeYear": "8.87%",
     "time": 611,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 545,
     "dailyMinutesDown": {
-      "2026-12-30": 311,
+      "2026-12-30": 526,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1312,7 +1312,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 311,
+      "2026-12-30": 527,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1696,7 +1696,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 311,
+      "2026-12-30": 527,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
